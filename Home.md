@@ -1,3 +1,56 @@
+# 그라운드 룰 
+> 프로젝트 기간  : **2022-06-27 ~ 2022-07-09**
+
+## 🗣️스크럼
+
+`9:00 ~ 10:00` 
+
+- 어제 작업내용 (간략하게)
+- 오늘 할일 (간략하게)
+- 그외 협의 사항
+- 컨디션 공유도 가능
+
+---
+
+## 📏그라운드 룰
+
+- 코어 타임 : 10:00 ~ 21:00
+- 코어타임 외 급한 용무시: Discord DM?
+- [스크럼] 진행중 PR 확인 및 리뷰 작업
+- [스크럼] 하루 진행할 기능 나누어 가지고
+- [코어타임] 개발, 자신이 맏은 기능 완료시 다같이 PR 리뷰 및 반영
+- 기능 구현중 막히거나 에러가 나는 사항이 있다면 Bug Issue 로 만들기
+---
+
+## 👥Team Member
+
+- 브랜뉴
+    - GitHub ID : [https://github.com/Brandnew-one](https://github.com/Brandnew-one)
+- Shin
+    - GitHub ID :  [https://github.com/dongeunshin](https://github.com/dongeunshin)
+- Kai
+    - GitHub ID : TaeKyeongKim [https://github.com/TaeKyeongKim](https://github.com/TaeKyeongKim)
+---
+
+## 📄Convention
+### Git
+
+- 브랜치 컨밴션 :  {feature}/{some_Name}
+- Commit
+    - `feat` = 주로 사용자에게 새로운 기능이 추가되는 경우
+    - `fix` = 사용자가 사용하는 부분에서 bug가 수정되는 경우
+    - `docs` = 문서에 변경 사항이 있는 경우
+    - `style` = 세미콜론을 까먹어서 추가하는 것 같이 형식적인 부분을 다루는 경우 (코드의 변화가 생산적인 것이 아닌 경우)
+    - `refactor` = production code를 수정하는 경우 (변수의 네이밍을 수정하는 경우)
+    - `test` = 테스트 코드를 수정하거나, 추가하는 경우 (코드의 변화가 생산적인 것이 아닌 경우)
+    - `chore` = 별로 중요하지 않은 일을 수정하는 경우 (코드의 변화가 생산적인 것이 아닌 경우)
+    
+    ```
+    [#issueNumber] {Commit키워드}: 작업 제목
+    
+    예)[#1] feat: What did
+    ```
+
 # 요구사항 분석
 
 - Main 화면  :
